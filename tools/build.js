@@ -319,7 +319,7 @@ ${ogAlt.join('\n')}
 ${c.dir === 'rtl' ? `<link rel="stylesheet" href="${root}assets/css/fonts-rtl.css">\n` : ''}<link rel="stylesheet" href="${root}assets/css/main.css">
 
 <!-- ===== TEXTS (all 4 languages) ===== -->
-<script src="${root}texts.js"></script>
+<script src="${root}texts.js" defer></script>
 
 <!-- ===== STRUCTURED DATA ===== -->
 <script type="application/ld+json">
