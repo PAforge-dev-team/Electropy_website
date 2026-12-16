@@ -990,10 +990,22 @@
           <!-- ===== FOOTER ===== -->
           <g class="reveal">
             <path class="st112" d="M72,3370h1296"/>
-            <text class="st69" transform="translate(72 3418)">
+            <!-- Clear brand mark and a defined navigation dock make the footer feel intentional. -->
+            <g aria-hidden="true" transform="translate(72 3387)">
+              <rect width="34" height="34" rx="5" fill="#0b1b2a"/>
+              <path d="M9 22h17M9 17h13M9 12h8" stroke="#9fc5d0" stroke-width="2.5" stroke-linecap="square" fill="none"/>
+            </g>
+            <rect x="1032" y="3385" width="336" height="52" rx="10" fill="#e4ded1" stroke="#c2c9c2" stroke-width="1"/>
+            <!-- A subtle circuit trace fills the open lower-right space. -->
+            <g fill="none" stroke="#71868d" stroke-width="1.5" opacity=".36" aria-hidden="true">
+              <path d="M1110 3470h86v24h58m-144 0v28h96m-38-52v-18h82"/>
+              <circle cx="1196" cy="3470" r="3" fill="#71868d"/><circle cx="1254" cy="3494" r="3" fill="#71868d"/>
+              <circle cx="1206" cy="3522" r="3" fill="#71868d"/><circle cx="1202" cy="3448" r="3" fill="#71868d"/>
+            </g>
+            <text class="st69" transform="translate(118 3418)">
               <tspan x="0" y="0" data-text="footer_brand" data-fit="600">{{t:footer_brand}}</tspan>
             </text>
-            <text class="st60" transform="translate(72 3443)">
+            <text class="st60" transform="translate(118 3443)">
               <tspan x="0" y="0" data-text="footer_team" data-fit="600">{{t:footer_team}}</tspan>
             </text>
             <g>
@@ -1033,10 +1045,15 @@
       <!-- FOOTER -->
       <g class="reveal">
         <path d="M20 3396h390" stroke="#819399"/>
-        <text x="20" y="3438" font-size="18" font-weight="700" fill="#17303e" data-squeeze="386">
+        <g aria-hidden="true" transform="translate(20 3408)">
+          <rect width="38" height="38" rx="6" fill="#0b1b2a"/>
+          <path d="M10 25h19M10 19h14M10 13h9" stroke="#9fc5d0" stroke-width="2.8" stroke-linecap="square" fill="none"/>
+        </g>
+        <rect x="14" y="3470" width="402" height="38" rx="9" fill="#e4ded1" stroke="#c2c9c2"/>
+        <text x="66" y="3438" font-size="18" font-weight="700" fill="#17303e" data-squeeze="350">
           <tspan data-text="footer_brand">{{t:footer_brand}}</tspan>
         </text>
-        <text x="20" y="3460" font-size="12" fill="#687980" data-squeeze="386">
+        <text x="66" y="3460" font-size="12" fill="#687980" data-squeeze="340">
           <tspan data-text="footer_team">{{t:footer_team}}</tspan>
         </text>
         <text class="footer-link" data-nav="home" x="20" y="3496" font-size="13" fill="#52666e" data-squeeze="50">
@@ -1081,6 +1098,6 @@
 <div class="resistor-shadow" id="resistorShadow"></div>
 <div class="resistor-body" id="resistorBody"></div>
 
-<script src="{{ROOT}}assets/js/main.js"></script>
+<script src="{{ROOT}}assets/js/main.js" defer></script>
 </body>
 </html>
